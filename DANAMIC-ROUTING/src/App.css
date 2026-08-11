@@ -1,0 +1,38 @@
+.container{
+    border: 2px solid blakc;
+    padding: 10px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+.card{
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.navlink{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+
+/* .elements{
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+} */
